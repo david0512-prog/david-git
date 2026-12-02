@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+}
+:root{
+    --white: #fff;
+    --Black: #000000;
+    --Red: #a70d0d;
+}
+nav{
+justify-content: center;
+    display: flex;
+    gap: 10rem;
+    flex-direction: row;
+    padding: 3rem 2rem;
+    color: var(--white@);
+}
+nav #logo{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+nav .navegacion{
+    font-size: 35px;
+    font-weight: bold;
+    align-items: center;
+    gap: 3rem;
+    display: flex;
+}
+
+nav #iconos{
+    display: flex;
+    gap: 2rem;
+}
+nav #iconos .fa-bars{
+    color: var(--Red);
+}
+nav #iconos i{
+    background-color: #e4e4e4;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    width: 3rem;
+}
+header{
+    background-image: ;
+    width: 100%;
+    background-size: 100%;
+}
+header .hero_content{
+    width: 50%;
+}
+header .hero_content h1{
+    color: black;
+    font-size: 0px;
+}
+header .hero_content p{
+    color: black;
+    font-size: 40%;
+}
+header .hero_content h2{
+    font-size: 40%;
+    color: black;
+}
+header .hero_content h2 span{
+    color: black;
+    font-size: 20px;
+}
+header .hero_content #btn{
+    padding: ;
+    display: flex;
+
+}
